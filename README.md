@@ -462,6 +462,8 @@ This repository provides a set of ROS 2 packages to integrate llama.cpp into ROS
 - [AI革新之路：14篇AI Agents论文，探讨人工智能未来](https://mp.weixin.qq.com/s/apSIgDlU6szfEuKSvvDXGw) by AMiner科技 · Sep 2, 2023
 - [AI Agent+to B，下一个入口级平台机会｜甲子光年](https://mp.weixin.qq.com/s/Lwr8CnJ0-Ky2md1j5TfW7w) by 武静静 · Sep 15, 2023
 - `Video` [Harrison Chase - Agents Masterclass from LangChain Founder (LLM Bootcamp)](https://www.youtube.com/watch?v=DWUdGhRrv2c) by The Full Stack · May 25, 2023  - Harrison Chase （LangChain CEO）25分钟关于GPT Agents的tutorial
+- `Directory` [Botstest](https://botstest.com/) - Robot model profiles, robotics and embodied AI development resources, datasets, and learning roadmaps.
+
 
 ----
 ## Acknowledgement
